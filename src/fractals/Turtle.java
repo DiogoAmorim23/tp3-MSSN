@@ -23,7 +23,7 @@ public class Turtle {
 		len *= s;
 	}
 
-	public void render(LSystem lsys, PApplet p, Subplot plt)
+	public void render(LSystem lsys, PApplet p, SubPlot plt)
 	{
 		p.stroke(0);
 		float[] lenPix = plt.getDimInPixel(len, len);

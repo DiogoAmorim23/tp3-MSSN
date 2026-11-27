@@ -2,6 +2,8 @@ package setup;
 import ca.TestGOL;
 import ca.TestCA;
 import dla.DLA;
+import chaos.ChaosGameApp;
+import fractals.LSystemFractaisApp;
 import processing.core.PApplet;
 
 public class ProcessingSetup extends PApplet {
@@ -47,7 +49,9 @@ public class ProcessingSetup extends PApplet {
 		// app = new Hello();
 		// app = new TestCA(); 
 		// app = new DLA(); // DESCOMENTAR PARA CORRER O DLA
-		app = new TestGOL(); // DESCOMENTAR PARA CORRER O JOGO DA VIDA
+		// app = new TestGOL(); // DESCOMENTAR PARA CORRER O JOGO DA VIDA
+		// app = new ChaosGameApp(); // DESCOMENTAR PARA CORRER O JOGO DO CAOS (B1)
+		app = new LSystemFractaisApp(); // DESCOMENTAR PARA CORRER OS FRACTAIS L-SYSTEM (C1)
 		PApplet.main(ProcessingSetup.class);
 	}
 	

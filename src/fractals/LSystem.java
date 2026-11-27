@@ -2,7 +2,7 @@ package fractals;
 
 public class LSystem {
 	private String sequence;
-	private Rule[] rules;
+	private Rule[] ruleset;
 	private int generation;
 
 	public LSystem(String axiom, Rule[] ruleset)
@@ -16,7 +16,7 @@ public class LSystem {
 		return generation;
 	}
 
-	public Strubg getSequence() {
+	public String getSequence() {
 		return sequence;
 	}
 
